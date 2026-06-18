@@ -3,3 +3,5 @@
 __pycache__/
 *.pyc
 *.pyo
+data/parsed/*.csv
+data/processed/*.npy
