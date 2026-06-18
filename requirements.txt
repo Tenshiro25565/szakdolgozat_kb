@@ -1,0 +1,14 @@
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.5
+scipy>=1.13
+matplotlib>=3.9
+seaborn>=0.13
+plotly>=5.22
+tqdm>=4.66
+pyyaml>=6.0
+joblib>=1.4
+torch>=2.3
+drain3>=0.9
+jupyter>=1.0
+ipykernel>=6.29

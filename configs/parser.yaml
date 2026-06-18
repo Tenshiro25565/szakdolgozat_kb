@@ -1,0 +1,3 @@
+raw_dir: dataset/raw
+glob: "**/*"
+out_csv: data/parsed/parsed_logs.csv

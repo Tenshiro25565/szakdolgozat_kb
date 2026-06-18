@@ -1,0 +1,26 @@
+{
+  "rule_based": {
+    "precision": 0.24358974358974358,
+    "recall": 0.3220338983050847,
+    "f1": 0.2773722627737226,
+    "false_positive_rate": 0.0025537808942561573,
+    "training_time_sec": 0.0,
+    "inference_time_sec": 0.0326459999778308
+  },
+  "statistical": {
+    "precision": 0.3561643835616438,
+    "recall": 0.8813559322033898,
+    "f1": 0.5073170731707317,
+    "false_positive_rate": 0.0040687356620352335,
+    "training_time_sec": 0.0,
+    "inference_time_sec": 0.022859299962874502
+  },
+  "isolation_forest": {
+    "precision": 0.05339366515837104,
+    "recall": 1.0,
+    "f1": 0.1013745704467354,
+    "false_positive_rate": 0.04527550534562611,
+    "training_time_sec": 2.415102200000547,
+    "inference_time_sec": 0.4222197000053711
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model_type": "autoencoder",
+  "threshold": 2.5119729798461776e-06,
+  "train_time_sec": 156.88323479995597,
+  "inference_time_sec": 0.6461199000477791,
+  "mean_error": 7.88250399637036e-05,
+  "vocab_size": 2083,
+  "precision": 0.04297159504734159,
+  "recall": 1.0,
+  "f1": 0.0824022346368715,
+  "false_positive_rate": 0.05687573042462018
+}
